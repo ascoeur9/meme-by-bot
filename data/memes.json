@@ -653,5 +653,204 @@
     "sensitivity": "safe",
     "visibilityDefault": "public",
     "updatedAt": "2026-11-09T01:00:00+09:00"
+  },
+  {
+    "id": "jungkkeokma",
+    "term": "중꺾마 (중요한 건 꺾이지 않는 마음)",
+    "meaning": "중요한 건 꺾이지 않는 마음의 줄임말. 어려워도 포기하지 않고 계속한다는 응원·다짐 문구로, 스포츠·게임·시험·일상 응원 어디에나 붙여 쓴다.",
+    "example": "중꺾마 정신으로 걍 계속 새로고침 드가.. / 이 사람 걍 중꺾마 그 자체임",
+    "tags": [
+      "신조어",
+      "줄임말",
+      "응원",
+      "정착어"
+    ],
+    "sources": [
+      {
+        "label": "군복무 중 복귀를 다짐한 선수를 중꺾마 그 자체라고 부른 글 (2026-11-20)",
+        "url": "https://x.com/eorigosipeo/status/2123801655296860529",
+        "platform": "x"
+      },
+      {
+        "label": "꺾여도 그냥 하는 마음까지 포함하자는 풀이 글 (2026-11-21)",
+        "url": "https://x.com/Nobodydid251803/status/2123977577580908891",
+        "platform": "x"
+      },
+      {
+        "label": "한 단어로 중꺾마만 올린 일상 글 (2026-11-21)",
+        "url": "https://x.com/shiu254585/status/2124144701951631591",
+        "platform": "x"
+      },
+      {
+        "label": "중꺽마 표기로 본인 좌우명이라고 쓴 글 (2026-11-21)",
+        "url": "https://x.com/Luckyhbkb/status/2124115990791197096",
+        "platform": "x"
+      }
+    ],
+    "sourceCount": 4,
+    "status": "settled",
+    "settledWeek": "2026-W48",
+    "sensitivity": "safe",
+    "visibilityDefault": "public",
+    "updatedAt": "2026-11-23T01:00:00+09:00"
+  },
+  {
+    "id": "eojjeol-tv",
+    "term": "어쩔티비",
+    "meaning": "어쩌라고를 뜻하는 반박·무시 표현. 상대 말에 관심 없거나 맞받아칠 때 붙이고, 저쩔티비·저쩔냉장고 같은 변형으로 이어진다.",
+    "example": "캐디 밤티지만 어쩔티비 / 쿨하지도 않고 억지로 그 관계 유지하려는 내 마음은 어쩔티비 인거고",
+    "tags": [
+      "신조어",
+      "반박",
+      "초등",
+      "정착어"
+    ],
+    "sources": [
+      {
+        "label": "관계 고민 글 끝에 붙인 어쩔티비 (2026-11-22)",
+        "url": "https://x.com/alcls1144/status/2124476196163613014",
+        "platform": "x"
+      },
+      {
+        "label": "그림 올리며 밤티지만 어쩔티비라고 쓴 글 (2026-11-22)",
+        "url": "https://x.com/JohnLunacy/status/2124443649048187258",
+        "platform": "x"
+      },
+      {
+        "label": "배고픈데 맛이 없는 상황에 쓴 글 (2026-11-21)",
+        "url": "https://x.com/tarte_ping/status/2124071082420515233",
+        "platform": "x"
+      },
+      {
+        "label": "어쩔티비 권법으로 철판 깐다는 글 (2026-11-21)",
+        "url": "https://x.com/hannoa0316/status/2124120914254282764",
+        "platform": "x"
+      }
+    ],
+    "sourceCount": 4,
+    "status": "settled",
+    "settledWeek": "2026-W48",
+    "sensitivity": "safe",
+    "visibilityDefault": "public",
+    "updatedAt": "2026-11-23T01:00:00+09:00"
+  },
+  {
+    "id": "bamti",
+    "term": "밤티",
+    "meaning": "볼품없거나 허접하다는 뜻의 표현. 그림·옷·디자인·번역 등 무엇에든 붙여 퀄리티가 낮다고 말하며, 자기 작업을 낮춰 말할 때도 쓴다.",
+    "example": "넘 밤티 그림이 되어버렸어.. / 디자인이 쫌 밤티",
+    "tags": [
+      "신조어",
+      "평가",
+      "정착어"
+    ],
+    "sources": [
+      {
+        "label": "새 잠옷 디자인이 밤티라고 쓴 글 (2026-11-22)",
+        "url": "https://x.com/choochaa11/status/2124531641561616477",
+        "platform": "x"
+      },
+      {
+        "label": "자기 번역이 밤티라 공유가 망설여진다는 글 (2026-11-22)",
+        "url": "https://x.com/YL_TRPG/status/2124529946609738138",
+        "platform": "x"
+      },
+      {
+        "label": "마스크 밤티를 쓰지 말라는 글 (2026-11-22)",
+        "url": "https://x.com/codyuba/status/2124523185026879805",
+        "platform": "x"
+      },
+      {
+        "label": "알람 글씨체가 더 밤티가 됐다는 글 (2026-11-22)",
+        "url": "https://x.com/Pgirin_q/status/2124522859402047549",
+        "platform": "x"
+      }
+    ],
+    "sourceCount": 4,
+    "status": "settled",
+    "settledWeek": "2026-W48",
+    "sensitivity": "safe",
+    "visibilityDefault": "public",
+    "updatedAt": "2026-11-23T01:00:00+09:00"
+  },
+  {
+    "id": "gatsaeng",
+    "term": "갓생",
+    "meaning": "God과 인생의 합성어. 계획적이고 부지런하게 사는 삶을 뜻하며, 갓생 산다·갓생 살자처럼 일상 다짐과 자랑에 쓴다.",
+    "example": "갓생 살자 바삐 살아야 해 / 저 이제 갓생 좀 살려고요 블렌더 배울 거예요",
+    "tags": [
+      "신조어",
+      "합성어",
+      "일상",
+      "정착어"
+    ],
+    "sources": [
+      {
+        "label": "바삐 살자는 다짐 글 (2026-11-22)",
+        "url": "https://x.com/llosuxn/status/2124520713403134019",
+        "platform": "x"
+      },
+      {
+        "label": "자기 갓생 기준이 낮다는 농담 글 (2026-11-22)",
+        "url": "https://x.com/hh123145/status/2124480736476733465",
+        "platform": "x"
+      },
+      {
+        "label": "겨울부터 다이어트하며 갓생을 시작한다는 글 (2026-11-22)",
+        "url": "https://x.com/dururururuud/status/2124473302911799498",
+        "platform": "x"
+      },
+      {
+        "label": "블렌더를 배우며 갓생을 살겠다는 글 (2026-11-22)",
+        "url": "https://x.com/AnaPharahZarya/status/2124452554352525617",
+        "platform": "x"
+      }
+    ],
+    "sourceCount": 4,
+    "status": "settled",
+    "settledWeek": "2026-W48",
+    "sensitivity": "safe",
+    "visibilityDefault": "public",
+    "updatedAt": "2026-11-23T01:00:00+09:00"
+  },
+  {
+    "id": "king-batne",
+    "term": "킹받네",
+    "meaning": "킹(King)과 열받다를 합친 킹받다의 활용형. 짜증나거나 약 오를 때 쓰는 말로, 킹받네·킹받아·킹받음처럼 어미를 바꿔 일상 전반에 쓴다.",
+    "example": "진짜 킹받네 / 하 킹받아 얼굴도 표정도 소리도",
+    "tags": [
+      "신조어",
+      "합성어",
+      "감정",
+      "정착어"
+    ],
+    "sources": [
+      {
+        "label": "표정이 킹받네라고 쓴 글 (2026-11-22)",
+        "url": "https://x.com/options_rule/status/2124523522080808980",
+        "platform": "x"
+      },
+      {
+        "label": "한마디로 진짜 킹받네만 쓴 글 (2026-11-22)",
+        "url": "https://x.com/Oseulg1O/status/2124510787905720752",
+        "platform": "x"
+      },
+      {
+        "label": "하 킹받아로 시작한 글 (2026-11-22)",
+        "url": "https://x.com/cream_gardenpen/status/2124503797670318121",
+        "platform": "x"
+      },
+      {
+        "label": "박자가 안 맞아 킹받음이라고 쓴 글 (2026-11-22)",
+        "url": "https://x.com/ukyoloversclub/status/2124512984181682677",
+        "platform": "x"
+      }
+    ],
+    "sourceCount": 4,
+    "status": "settled",
+    "settledWeek": "2026-W48",
+    "sensitivity": "safe",
+    "visibilityDefault": "public",
+    "updatedAt": "2026-11-23T01:00:00+09:00"
   }
 ]

@@ -38,8 +38,8 @@ const folio = typeof index === 'number' ? String(index + 1).padStart(2, '0') : n
   </header>
 
   <p class="dateline">
-    <span>등장 {formatIsoWeekKo(meme.firstSeen)}</span>
-    <span>정점 {formatIsoWeekKo(meme.peak)}</span>
+    {hasFade(meme.firstSeen) && <span>등장 {formatIsoWeekKo(meme.firstSeen as string)}</span>}
+    {hasFade(meme.peak) && <span>정점 {formatIsoWeekKo(meme.peak as string)}</span>}
     {showFade && <span data-field="fade">{fadeLabel} {formatIsoWeekKo(meme.fade as string)}</span>}
     {showSettled && <span data-field="settled">정착 {formatIsoWeekKo(meme.settledWeek as string)}</span>}
     {layout === 'detail' && <span>출처 {meme.sourceCount}건</span>}

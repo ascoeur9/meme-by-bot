@@ -26,8 +26,9 @@ export interface Meme {
   term: string;
   meaning: string;
   example: string;
-  firstSeen: string;
-  peak: string;
+  /** May be empty for settled words that predate searchable history. */
+  firstSeen?: string | null;
+  peak?: string | null;
   fade?: string | null;
   sourceCount: number;
   sources?: MemeSource[];
@@ -46,8 +47,8 @@ export interface UnlockPayload {
   meaning: string;
   example: string;
   tags: string[];
-  firstSeen: string;
-  peak: string;
+  firstSeen?: string | null;
+  peak?: string | null;
   fade?: string | null;
   updatedAt: string;
   sources?: MemeSource[];

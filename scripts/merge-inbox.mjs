@@ -59,7 +59,11 @@ function validateMeme(meme, ctx) {
     return null;
   }
 
+  // Settled words often predate searchable history, so firstSeen/peak may be empty for them.
+  const optionalWeeks = meme.status === 'settled' ? new Set(['firstSeen', 'peak']) : new Set();
+
   for (const key of REQUIRED) {
+    if (optionalWeeks.has(key)) continue;
     if (!(key in meme) || meme[key] === undefined || meme[key] === null) {
       fail(`${ctx}: missing required field "${key}"`);
     }
@@ -69,8 +73,12 @@ function validateMeme(meme, ctx) {
   if (!isNonEmptyString(meme.term)) fail(`${ctx}: term must be a non-empty string`);
   if (!isNonEmptyString(meme.meaning)) fail(`${ctx}: meaning must be a non-empty string`);
   if (!isNonEmptyString(meme.example)) fail(`${ctx}: example must be a non-empty string`);
-  if (!isNonEmptyString(meme.firstSeen)) fail(`${ctx}: firstSeen must be a non-empty string`);
-  if (!isNonEmptyString(meme.peak)) fail(`${ctx}: peak must be a non-empty string`);
+  for (const key of ['firstSeen', 'peak']) {
+    const v = meme[key];
+    const empty = v === undefined || v === null || (typeof v === 'string' && v.trim() === '');
+    if (empty && optionalWeeks.has(key)) continue;
+    if (!isNonEmptyString(v)) fail(`${ctx}: ${key} must be a non-empty string`);
+  }
   if (!isNonEmptyString(meme.updatedAt)) fail(`${ctx}: updatedAt must be a non-empty string`);
 
   if (typeof meme.sourceCount !== 'number' || !Number.isFinite(meme.sourceCount)) {

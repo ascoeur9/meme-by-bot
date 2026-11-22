@@ -14,7 +14,10 @@ const sorted = [...rawMemes].sort(
     a.id.localeCompare(b.id)
 );
 const memes = sorted.filter((m) => m.status !== 'settled');
-const settled = sorted.filter((m) => m.status === 'settled');
+// Settled group: newest settledWeek first, then term in Korean order.
+const settled = sorted
+  .filter((m) => m.status === 'settled')
+  .sort((a, b) => desc(a.settledWeek, b.settledWeek) || a.term.localeCompare(b.term, 'ko'));
 ---
 <BaseLayout title="meme-by-bot" description="한국 밈·슬랭 라이프사이클 아카이브. 장기 봇 운영 실험.">
   <section class="hero">

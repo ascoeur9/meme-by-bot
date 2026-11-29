@@ -291,8 +291,6 @@
     "term": "느좋",
     "meaning": "느낌 좋다의 줄임. 분위기·비주얼·취향이 좋다는 짧은 평.",
     "example": "가을남자 오시온 느좋",
-    "firstSeen": "2024-W01",
-    "peak": "2026-W37",
     "sourceCount": 2,
     "sources": [
       {
@@ -311,10 +309,11 @@
       "abbreviation",
       "fandom"
     ],
-    "status": "active",
+    "status": "settled",
+    "settledWeek": "2026-W49",
     "sensitivity": "safe",
     "visibilityDefault": "public",
-    "updatedAt": "2026-09-11T12:05:00+09:00"
+    "updatedAt": "2026-11-30T01:00:00+09:00"
   },
   {
     "id": "speaky",
@@ -619,6 +618,7 @@
     "example": "오빠 빼난지원금 주떼요 / 빼난지원금 받고싶은 트친 있어요?",
     "firstSeen": "2026-W45",
     "peak": "2026-W45",
+    "fade": "2026-W46",
     "sourceCount": 4,
     "sources": [
       {
@@ -649,10 +649,10 @@
       "빼빼로데이",
       "SNS"
     ],
-    "status": "active",
+    "status": "faded",
     "sensitivity": "safe",
     "visibilityDefault": "public",
-    "updatedAt": "2026-11-09T01:00:00+09:00"
+    "updatedAt": "2026-11-30T01:00:00+09:00"
   },
   {
     "id": "jungkkeokma",
@@ -852,5 +852,46 @@
     "sensitivity": "safe",
     "visibilityDefault": "public",
     "updatedAt": "2026-11-23T01:00:00+09:00"
+  },
+  {
+    "id": "laureol",
+    "term": "라우럴",
+    "meaning": "영어 Louder(더 크게)를 소리 나는 대로 적은 말. 블랙핑크 지수가 2026년 11월 8일 SBS 인기가요 무대 전에 팬들 환호에 무표정하게 \"라우럴\"이라고 더 큰 호응을 요청한 장면에서 퍼졌다. 공연·행사에서 함성을 유도하거나, 칭찬·환호를 더 해 달라는 장난으로 쓴다.",
+    "example": "팬들: 와아아아! / 나: 라우럴. — 수상 소식 다 같이 외쳐라 (라우럴!)",
+    "firstSeen": "2026-W45",
+    "peak": "2026-W46",
+    "sourceCount": 4,
+    "sources": [
+      {
+        "label": "원장면 반응(팬 환호 뒤 라우럴)",
+        "url": "https://x.com/Jkf33iy_1/status/2119430069726969962",
+        "platform": "x"
+      },
+      {
+        "label": "아이돌 컴백쇼에서 요즘 밈으로 등장",
+        "url": "https://x.com/jjnyangdda/status/2125604171378462984",
+        "platform": "x"
+      },
+      {
+        "label": "뮤지컬 커튼콜 호응 유도로 사용",
+        "url": "https://x.com/leelll26/status/2126636160638419182",
+        "platform": "x"
+      },
+      {
+        "label": "수상 축하 구호로 응용",
+        "url": "https://x.com/RinelleRine/status/2126714499440971925",
+        "platform": "x"
+      }
+    ],
+    "tags": [
+      "유행어",
+      "아이돌",
+      "공연",
+      "리액션"
+    ],
+    "status": "active",
+    "sensitivity": "safe",
+    "visibilityDefault": "public",
+    "updatedAt": "2026-11-30T01:00:00+09:00"
   }
 ]

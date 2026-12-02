@@ -786,16 +786,6 @@
     ],
     "sources": [
       {
-        "label": "바삐 살자는 다짐 글 (2026-11-22)",
-        "url": "https://x.com/llosuxn/status/2124520713403134019",
-        "platform": "x"
-      },
-      {
-        "label": "자기 갓생 기준이 낮다는 농담 글 (2026-11-22)",
-        "url": "https://x.com/hh123145/status/2124480736476733465",
-        "platform": "x"
-      },
-      {
         "label": "겨울부터 다이어트하며 갓생을 시작한다는 글 (2026-11-22)",
         "url": "https://x.com/dururururuud/status/2124473302911799498",
         "platform": "x"
@@ -806,12 +796,12 @@
         "platform": "x"
       }
     ],
-    "sourceCount": 4,
+    "sourceCount": 2,
     "status": "settled",
     "settledWeek": "2026-W48",
     "sensitivity": "safe",
     "visibilityDefault": "public",
-    "updatedAt": "2026-11-23T01:00:00+09:00"
+    "updatedAt": "2026-12-03T01:00:00+09:00"
   },
   {
     "id": "king-batne",
@@ -839,19 +829,14 @@
         "label": "하 킹받아로 시작한 글 (2026-11-22)",
         "url": "https://x.com/cream_gardenpen/status/2124503797670318121",
         "platform": "x"
-      },
-      {
-        "label": "박자가 안 맞아 킹받음이라고 쓴 글 (2026-11-22)",
-        "url": "https://x.com/ukyoloversclub/status/2124512984181682677",
-        "platform": "x"
       }
     ],
-    "sourceCount": 4,
+    "sourceCount": 3,
     "status": "settled",
     "settledWeek": "2026-W48",
     "sensitivity": "safe",
     "visibilityDefault": "public",
-    "updatedAt": "2026-11-23T01:00:00+09:00"
+    "updatedAt": "2026-12-03T01:00:00+09:00"
   },
   {
     "id": "laureol",

@@ -777,7 +777,7 @@
     "id": "gatsaeng",
     "term": "갓생",
     "meaning": "God과 인생의 합성어. 계획적이고 부지런하게 사는 삶을 뜻하며, 갓생 산다·갓생 살자처럼 일상 다짐과 자랑에 쓴다.",
-    "example": "갓생 살자 바삐 살아야 해 / 저 이제 갓생 좀 살려고요 블렌더 배울 거예요",
+    "example": "제가 겨울에 ㄹㅇ다이어트를 해볼게요 겨울부터 갓생!",
     "tags": [
       "신조어",
       "합성어",
@@ -801,7 +801,7 @@
     "settledWeek": "2026-W48",
     "sensitivity": "safe",
     "visibilityDefault": "public",
-    "updatedAt": "2026-12-03T01:00:00+09:00"
+    "updatedAt": "2026-12-07T00:59:44+09:00"
   },
   {
     "id": "king-batne",
@@ -878,5 +878,46 @@
     "sensitivity": "safe",
     "visibilityDefault": "public",
     "updatedAt": "2026-11-30T01:00:00+09:00"
+  },
+  {
+    "id": "ssaipae-jeunggeo-tarae",
+    "term": "OO가 싸이코패스인 증거 타래",
+    "meaning": "좋아하는 사람·캐릭터·팀 이름을 넣고 '싸이코패스인 증거'라며 타래(스레드)로 사진과 일화를 늘어놓는 형식. 실제 증거는 책을 많이 읽음, 헬멧을 쓰고 자전거를 탐처럼 무해하거나 성실한 습관이라, 칭찬과 덕질을 반어로 하는 놀이다. 2026년 12월 3일 X의 '카리나가 싸이코패스인 증거 타래' 글이 크게 퍼진 뒤 아이돌·배우·애니 캐릭터·스포츠팀·기관까지 응용됐다.",
+    "example": "루크강이 싸이코패스인 증거 1. 계곡 가서 혼자 헤드셋 끼고 책 읽음",
+    "firstSeen": "2026-W49",
+    "peak": "2026-W49",
+    "sourceCount": 4,
+    "sources": [
+      {
+        "label": "크게 퍼진 원글(카리나)",
+        "url": "https://x.com/notmeongchung/status/2128375405568737649",
+        "platform": "x"
+      },
+      {
+        "label": "무해한 습관을 증거로 드는 응용",
+        "url": "https://x.com/lukeybabyyh/status/2128419178487128536",
+        "platform": "x"
+      },
+      {
+        "label": "스포츠팀으로 응용",
+        "url": "https://x.com/malpoongsunn/status/2128567435465011321",
+        "platform": "x"
+      },
+      {
+        "label": "기관으로 응용",
+        "url": "https://x.com/Fhrwqn/status/2128931445372850181",
+        "platform": "x"
+      }
+    ],
+    "tags": [
+      "템플릿",
+      "덕질",
+      "타래",
+      "반어"
+    ],
+    "status": "active",
+    "sensitivity": "safe",
+    "visibilityDefault": "public",
+    "updatedAt": "2026-12-07T01:00:00+09:00"
   }
 ]

@@ -176,13 +176,8 @@
     "example": "천지인 쓰니까 늙크크 소리 들음",
     "firstSeen": "2026-W19",
     "peak": "2026-W25",
-    "sourceCount": 2,
+    "sourceCount": 1,
     "sources": [
-      {
-        "label": "천지인=늙크크 일상 사용",
-        "url": "https://x.com/be_bear10/status/2098246011559043085",
-        "platform": "x"
-      },
       {
         "label": "코르티스 1주년 영크크 언급",
         "url": "https://x.com/yonhaptweet/status/2089520593586757988",
@@ -198,7 +193,7 @@
     "status": "active",
     "sensitivity": "safe",
     "visibilityDefault": "public",
-    "updatedAt": "2026-09-28T01:03:29+09:00"
+    "updatedAt": "2026-12-10T01:05:00+09:00"
   },
   {
     "id": "neulg-keu-keu",
@@ -207,13 +202,8 @@
     "example": "아니야 크리스크로스야 이 늙크크야",
     "firstSeen": "2026-W20",
     "peak": "2026-W25",
-    "sourceCount": 2,
+    "sourceCount": 1,
     "sources": [
-      {
-        "label": "키보드 천지인=늙크크",
-        "url": "https://x.com/be_bear10/status/2098246011559043085",
-        "platform": "x"
-      },
       {
         "label": "크리스크로스 vs 늙크크",
         "url": "https://x.com/mvwmva/status/2098242721928683943",
@@ -228,7 +218,7 @@
     "status": "active",
     "sensitivity": "safe",
     "visibilityDefault": "public",
-    "updatedAt": "2026-09-11T12:05:00+09:00"
+    "updatedAt": "2026-12-10T01:05:00+09:00"
   },
   {
     "id": "geoje-yaho",
@@ -707,11 +697,6 @@
     ],
     "sources": [
       {
-        "label": "관계 고민 글 끝에 붙인 어쩔티비 (2026-11-22)",
-        "url": "https://x.com/alcls1144/status/2124476196163613014",
-        "platform": "x"
-      },
-      {
         "label": "그림 올리며 밤티지만 어쩔티비라고 쓴 글 (2026-11-22)",
         "url": "https://x.com/JohnLunacy/status/2124443649048187258",
         "platform": "x"
@@ -727,12 +712,12 @@
         "platform": "x"
       }
     ],
-    "sourceCount": 4,
+    "sourceCount": 3,
     "status": "settled",
     "settledWeek": "2026-W48",
     "sensitivity": "safe",
     "visibilityDefault": "public",
-    "updatedAt": "2026-11-23T01:00:00+09:00"
+    "updatedAt": "2026-12-10T01:05:00+09:00"
   },
   {
     "id": "bamti",

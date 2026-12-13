@@ -762,7 +762,7 @@
     "id": "gatsaeng",
     "term": "갓생",
     "meaning": "God과 인생의 합성어. 계획적이고 부지런하게 사는 삶을 뜻하며, 갓생 산다·갓생 살자처럼 일상 다짐과 자랑에 쓴다.",
-    "example": "제가 겨울에 ㄹㅇ다이어트를 해볼게요 겨울부터 갓생!",
+    "example": "12시간 갓생 살고 4시간 트위터해도 갓생 산 건 맞지 않을까? / 요즘 ㄹㅈㄷ 갓생 살고있음",
     "tags": [
       "신조어",
       "합성어",
@@ -771,22 +771,32 @@
     ],
     "sources": [
       {
-        "label": "겨울부터 다이어트하며 갓생을 시작한다는 글 (2026-11-22)",
-        "url": "https://x.com/dururururuud/status/2124473302911799498",
+        "label": "트위터와 갓생",
+        "url": "https://x.com/dueduera/status/2130625538222067798",
         "platform": "x"
       },
       {
-        "label": "블렌더를 배우며 갓생을 살겠다는 글 (2026-11-22)",
-        "url": "https://x.com/AnaPharahZarya/status/2124452554352525617",
+        "label": "요즘 갓생 루틴",
+        "url": "https://x.com/packresa_cos/status/2130285380469739999",
+        "platform": "x"
+      },
+      {
+        "label": "오늘 갓생 살았다",
+        "url": "https://x.com/nimy_man/status/2130343782906556868",
+        "platform": "x"
+      },
+      {
+        "label": "내일부터 갓생",
+        "url": "https://x.com/u2evs/status/2131411131801694435",
         "platform": "x"
       }
     ],
-    "sourceCount": 2,
+    "sourceCount": 4,
     "status": "settled",
     "settledWeek": "2026-W48",
     "sensitivity": "safe",
     "visibilityDefault": "public",
-    "updatedAt": "2026-12-07T00:59:44+09:00"
+    "updatedAt": "2026-12-14T00:57:51+09:00"
   },
   {
     "id": "king-batne",
@@ -870,7 +880,7 @@
     "meaning": "좋아하는 사람·캐릭터·팀 이름을 넣고 '싸이코패스인 증거'라며 타래(스레드)로 사진과 일화를 늘어놓는 형식. 실제 증거는 책을 많이 읽음, 헬멧을 쓰고 자전거를 탐처럼 무해하거나 성실한 습관이라, 칭찬과 덕질을 반어로 하는 놀이다. 2026년 12월 3일 X의 '카리나가 싸이코패스인 증거 타래' 글이 크게 퍼진 뒤 아이돌·배우·애니 캐릭터·스포츠팀·기관까지 응용됐다.",
     "example": "루크강이 싸이코패스인 증거 1. 계곡 가서 혼자 헤드셋 끼고 책 읽음",
     "firstSeen": "2026-W49",
-    "peak": "2026-W49",
+    "peak": "2026-W50",
     "sourceCount": 4,
     "sources": [
       {
@@ -903,6 +913,6 @@
     "status": "active",
     "sensitivity": "safe",
     "visibilityDefault": "public",
-    "updatedAt": "2026-12-07T01:00:00+09:00"
+    "updatedAt": "2026-12-14T00:57:51+09:00"
   }
 ]

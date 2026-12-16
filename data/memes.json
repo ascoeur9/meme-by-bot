@@ -253,13 +253,8 @@
     "example": "오늘자 요약: 가난하게컸어? / 어~씨발련아!!!",
     "firstSeen": "2026-W35",
     "peak": "2026-W37",
-    "sourceCount": 2,
+    "sourceCount": 1,
     "sources": [
-      {
-        "label": "웹툰 요약에 대사 삽입",
-        "url": "https://x.com/letssoong/status/2098050857808154981",
-        "platform": "x"
-      },
       {
         "label": "삼국 패러디 영상",
         "url": "https://x.com/iamnotMrchu/status/2098066690663932136",
@@ -274,7 +269,7 @@
     "status": "active",
     "sensitivity": "sensitive",
     "visibilityDefault": "hidden",
-    "updatedAt": "2026-09-11T12:05:00+09:00"
+    "updatedAt": "2026-12-17T01:07:29+09:00"
   },
   {
     "id": "neu-jot",
@@ -531,7 +526,7 @@
     "example": "막내를 얼마나 아끼는지 감도 안 옴 / 서로 얼마나 리스펙하는지 감도 안 옴",
     "firstSeen": "2026-W27",
     "peak": "2026-W37",
-    "sourceCount": 3,
+    "sourceCount": 2,
     "sources": [
       {
         "label": "영케이 아버지 문자 일화",
@@ -541,11 +536,6 @@
       {
         "label": "두 줄 반복 응용",
         "url": "https://x.com/judyth_xo_/status/2099140210240233831",
-        "platform": "x"
-      },
-      {
-        "label": "10월에도 계속 쓰인다는 반응",
-        "url": "https://x.com/aninajollidago/status/2110399789200490968",
         "platform": "x"
       }
     ],
@@ -558,7 +548,7 @@
     "status": "active",
     "sensitivity": "safe",
     "visibilityDefault": "public",
-    "updatedAt": "2026-10-19T01:00:00+09:00"
+    "updatedAt": "2026-12-17T01:07:29+09:00"
   },
   {
     "id": "odisei",
@@ -567,7 +557,7 @@
     "example": "덕분에 오디세이 했습니다 / 혼자 4개 벌써 순삭함. 오디세이 임",
     "firstSeen": "2026-W45",
     "peak": "2026-W45",
-    "sourceCount": 4,
+    "sourceCount": 3,
     "sources": [
       {
         "label": "초등 유행어 정리 영상 확산",
@@ -577,11 +567,6 @@
       {
         "label": "직접 해 봤다는 인증",
         "url": "https://x.com/2121_purin/status/2119430795345727924",
-        "platform": "x"
-      },
-      {
-        "label": "디저트 네 개 인증",
-        "url": "https://x.com/ddithiXwX/status/2119342487949234652",
         "platform": "x"
       },
       {
@@ -599,7 +584,7 @@
     "status": "active",
     "sensitivity": "safe",
     "visibilityDefault": "public",
-    "updatedAt": "2026-11-09T01:00:00+09:00"
+    "updatedAt": "2026-12-17T01:07:29+09:00"
   },
   {
     "id": "ppaenan-jiwongeum",
@@ -670,19 +655,14 @@
         "label": "한 단어로 중꺾마만 올린 일상 글 (2026-11-21)",
         "url": "https://x.com/shiu254585/status/2124144701951631591",
         "platform": "x"
-      },
-      {
-        "label": "중꺽마 표기로 본인 좌우명이라고 쓴 글 (2026-11-21)",
-        "url": "https://x.com/Luckyhbkb/status/2124115990791197096",
-        "platform": "x"
       }
     ],
-    "sourceCount": 4,
+    "sourceCount": 3,
     "status": "settled",
     "settledWeek": "2026-W48",
     "sensitivity": "safe",
     "visibilityDefault": "public",
-    "updatedAt": "2026-11-23T01:00:00+09:00"
+    "updatedAt": "2026-12-17T01:07:29+09:00"
   },
   {
     "id": "eojjeol-tv",

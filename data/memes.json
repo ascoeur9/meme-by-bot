@@ -250,7 +250,7 @@
     "id": "ganan-keot-eo",
     "term": "가난하게 컸어?",
     "meaning": "상대의 취향·습관을 빈정대며 던지는 대사형 밈. 드라마 대사에서 숏폼으로 퍼짐.",
-    "example": "오늘자 요약: 가난하게컸어? / 어~씨발련아!!!",
+    "example": "가난하게 컸어?",
     "firstSeen": "2026-W35",
     "peak": "2026-W37",
     "sourceCount": 1,
@@ -269,7 +269,7 @@
     "status": "active",
     "sensitivity": "sensitive",
     "visibilityDefault": "hidden",
-    "updatedAt": "2026-12-17T01:07:29+09:00"
+    "updatedAt": "2026-12-17T01:24:02+09:00"
   },
   {
     "id": "neu-jot",
@@ -523,7 +523,7 @@
     "id": "gamdo-an-om",
     "term": "감도 안 옴",
     "meaning": "'상상도 안 될 만큼'이라는 과장 감탄. 「얼마나 ~했을지 감도 안 옴」을 두 줄로 반복해 쓰는 형식이 유행했다. 데이식스 영케이가 아버지에게 받은 문자(\"얼마나 잘할라고 하는지 감도 안 옴\")를 소개한 일화가 팬덤에서 퍼지며 템플릿이 됐다.",
-    "example": "막내를 얼마나 아끼는지 감도 안 옴 / 서로 얼마나 리스펙하는지 감도 안 옴",
+    "example": "얼마나 막내를 아끼는지 감도 안옴",
     "firstSeen": "2026-W27",
     "peak": "2026-W37",
     "sourceCount": 2,
@@ -548,13 +548,13 @@
     "status": "active",
     "sensitivity": "safe",
     "visibilityDefault": "public",
-    "updatedAt": "2026-12-17T01:07:29+09:00"
+    "updatedAt": "2026-12-17T01:24:02+09:00"
   },
   {
     "id": "odisei",
     "term": "오디세이",
     "meaning": "초등생 사이에서 쓰인다는 줄임말. 오늘 디저트 세 개 이상 먹었다는 뜻이다. 2026년 11월 초 현직 초등학생이 알려 주는 유행어 영상이 퍼지며, X에서도 자신이 오디세이했다고 인증하는 식으로 쓰이기 시작했다.",
-    "example": "덕분에 오디세이 했습니다 / 혼자 4개 벌써 순삭함. 오디세이 임",
+    "example": "덕분에 오디세이 했습니다",
     "firstSeen": "2026-W45",
     "peak": "2026-W45",
     "sourceCount": 3,
@@ -584,7 +584,7 @@
     "status": "active",
     "sensitivity": "safe",
     "visibilityDefault": "public",
-    "updatedAt": "2026-12-17T01:07:29+09:00"
+    "updatedAt": "2026-12-17T01:24:02+09:00"
   },
   {
     "id": "ppaenan-jiwongeum",
@@ -633,7 +633,7 @@
     "id": "jungkkeokma",
     "term": "중꺾마 (중요한 건 꺾이지 않는 마음)",
     "meaning": "중요한 건 꺾이지 않는 마음의 줄임말. 어려워도 포기하지 않고 계속한다는 응원·다짐 문구로, 스포츠·게임·시험·일상 응원 어디에나 붙여 쓴다.",
-    "example": "중꺾마 정신으로 걍 계속 새로고침 드가.. / 이 사람 걍 중꺾마 그 자체임",
+    "example": "이 사람 걍 중꺾마 그 자체임",
     "tags": [
       "신조어",
       "줄임말",
@@ -662,7 +662,7 @@
     "settledWeek": "2026-W48",
     "sensitivity": "safe",
     "visibilityDefault": "public",
-    "updatedAt": "2026-12-17T01:07:29+09:00"
+    "updatedAt": "2026-12-17T01:24:02+09:00"
   },
   {
     "id": "eojjeol-tv",

@@ -40,10 +40,11 @@
       "템플릿",
       "희화"
     ],
-    "status": "active",
+    "status": "faded",
     "sensitivity": "safe",
     "visibilityDefault": "public",
-    "updatedAt": "2026-09-11T02:00:00Z"
+    "updatedAt": "2026-12-20T16:15:00Z",
+    "fade": "2026-W51"
   },
   {
     "id": "oo-ppi",
@@ -266,10 +267,11 @@
       "shortform",
       "roast"
     ],
-    "status": "active",
+    "status": "faded",
     "sensitivity": "sensitive",
     "visibilityDefault": "hidden",
-    "updatedAt": "2026-12-17T01:24:02+09:00"
+    "updatedAt": "2026-12-20T16:15:00Z",
+    "fade": "2026-W50"
   },
   {
     "id": "neu-jot",
@@ -894,5 +896,45 @@
     "sensitivity": "safe",
     "visibilityDefault": "public",
     "updatedAt": "2026-12-14T00:57:51+09:00"
+  },
+  {
+    "id": "jang-wonyoung-eight",
+    "term": "장원영 에잇 (길을 비켜라 맘을 밝혀라)",
+    "meaning": "아이브 장원영의 솔로곡 『8 (Eight)』과 가사 「길을 비켜라 맘을 밝혀라」를 합격 기원·행운 부적처럼 반복 재생하거나 따라 부르는 밈. 2026년 11월 입시 시즌에 퍼지기 시작해 12월 수시·논술·추합 발표 주간에 X에서 합격 인증과 일상 소원(칼퇴 등)으로 확산됐다.",
+    "example": "오늘 하루 종일 장원영 에잇 무한재생 했는데 붙음 / 18시에 퇴근하기 위해 장원영 에잇 들어야겠음",
+    "firstSeen": "2026-W45",
+    "peak": "2026-W51",
+    "sourceCount": 4,
+    "sources": [
+      {
+        "label": "X 논술 합격 인증 (@lovedive1209, 2026-12-19)",
+        "url": "https://x.com/lovedive1209/status/2134229284080468198",
+        "platform": "x"
+      },
+      {
+        "label": "X 가사 인용 확산 (@imalja6431, 2026-12-17)",
+        "url": "https://x.com/imalja6431/status/2133548927014342878",
+        "platform": "x"
+      },
+      {
+        "label": "X 추합 공약 응용 (@ya99basket, 2026-12-18)",
+        "url": "https://x.com/ya99basket/status/2133963037904437625",
+        "platform": "x"
+      },
+      {
+        "label": "X 무한재생 합격 인증 (@makknang, 2026-12-18)",
+        "url": "https://x.com/makknang/status/2133874316655948103",
+        "platform": "x"
+      }
+    ],
+    "tags": [
+      "챌린지",
+      "행운",
+      "X"
+    ],
+    "status": "active",
+    "sensitivity": "safe",
+    "visibilityDefault": "public",
+    "updatedAt": "2026-12-20T16:15:00Z"
   }
 ]

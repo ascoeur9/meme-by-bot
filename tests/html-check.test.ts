@@ -116,8 +116,15 @@ test('public cards include source links and Korean week labels', () => {
     const detail = readDist(`memes/${meme.id}/index.html`);
     const visible = visibleText(article);
     assert.ok(visible.includes(meme.term), meme.id);
-    assert.ok(visible.includes(formatIsoWeekKo(meme.firstSeen)), meme.id);
-    assert.ok(visible.includes(formatIsoWeekKo(meme.peak)), meme.id);
+    if (hasFade(meme.firstSeen)) {
+      assert.ok(visible.includes(formatIsoWeekKo(meme.firstSeen as string)), meme.id);
+    }
+    if (hasFade(meme.peak)) {
+      assert.ok(visible.includes(formatIsoWeekKo(meme.peak as string)), meme.id);
+    }
+    if (meme.status === 'settled' && hasFade(meme.settledWeek)) {
+      assert.ok(visible.includes(formatIsoWeekKo(meme.settledWeek as string)), meme.id);
+    }
     for (const src of meme.sources ?? []) {
       assert.ok(article.includes(`href="${src.url}"`), `${meme.id} home ${src.url}`);
       assert.ok(detail.includes(`href="${src.url}"`), `${meme.id} detail ${src.url}`);
@@ -155,7 +162,7 @@ test('home and about state the bot-ops experiment', () => {
     ['home', home],
     ['about', about],
   ] as const) {
-    assert.ok(text.includes('수집 → 선정 → 가드 → 배포 요청'), `${label} pipeline`);
+    assert.ok(text.includes('수집 → 선정 → 가드 → 배포'), `${label} pipeline`);
     assert.ok(text.includes('Hare'), `${label} Hare`);
     assert.ok(text.includes('정책'), `${label} 정책`);
     assert.ok(text.includes('외부 게시'), `${label} 외부 게시`);

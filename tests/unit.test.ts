@@ -16,10 +16,21 @@ test('formatIsoWeekKo formats every firstSeen/peak in data/memes.json', () => {
   const weekKo = /^\d{4}년 \d{1,2}월 \d+째 주$/;
   assert.ok(memes.length > 0);
   for (const meme of memes) {
-    assert.match(formatIsoWeekKo(meme.firstSeen), weekKo, meme.id);
-    assert.match(formatIsoWeekKo(meme.peak), weekKo, meme.id);
+    if (hasFade(meme.firstSeen)) {
+      assert.match(formatIsoWeekKo(meme.firstSeen as string), weekKo, meme.id);
+    } else {
+      assert.equal(meme.status, 'settled', `${meme.id} missing firstSeen`);
+    }
+    if (hasFade(meme.peak)) {
+      assert.match(formatIsoWeekKo(meme.peak as string), weekKo, meme.id);
+    } else {
+      assert.equal(meme.status, 'settled', `${meme.id} missing peak`);
+    }
     if (hasFade(meme.fade)) {
       assert.match(formatIsoWeekKo(meme.fade as string), weekKo, meme.id);
+    }
+    if (hasFade(meme.settledWeek)) {
+      assert.match(formatIsoWeekKo(meme.settledWeek as string), weekKo, meme.id);
     }
   }
 });
